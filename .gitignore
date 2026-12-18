@@ -1,0 +1,9 @@
+# Personal punch data — never commit
+worktime.json
+horas.json
+*.json.bak
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
